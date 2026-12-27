@@ -1,0 +1,6 @@
+{
+  "name": "@opspilot/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend REST API for the OpsPilot AI platform"
+}

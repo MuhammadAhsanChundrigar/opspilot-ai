@@ -1,0 +1,11 @@
+{
+  "name": "opspilot-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered incident intelligence and IT operations platform",
+  "author": "Muhammad Ahsan Chundrigar",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

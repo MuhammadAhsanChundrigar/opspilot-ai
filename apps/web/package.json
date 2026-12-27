@@ -1,0 +1,6 @@
+{
+  "name": "@opspilot/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frontend dashboard for the OpsPilot AI platform"
+}

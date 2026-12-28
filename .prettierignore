@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+build/
+out/
+
+# Testing reports
+coverage/
+playwright-report/
+test-results/
+
+# Cache directories
+.cache/
+.turbo/
+.next/
+.vite/
+
+# Automatically generated lock file
+package-lock.json
+
+# Personal test folder
+docs/test/

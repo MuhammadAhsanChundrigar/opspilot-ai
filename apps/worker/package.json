@@ -1,0 +1,6 @@
+{
+  "name": "@opspilot/worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Background worker for event processing, incident detection, AI investigations and notifications"
+}

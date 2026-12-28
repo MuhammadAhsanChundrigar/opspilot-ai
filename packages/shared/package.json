@@ -6,5 +6,7 @@
   "scripts": {
     "build": "tsc --project tsconfig.json --listEmittedFiles",
     "typecheck": "tsc --project tsconfig.json --noEmit"
-  }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts"
 }
